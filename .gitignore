@@ -1,0 +1,23 @@
+# --- Note-Taking and Markdown Tools ---
+# Prevents personal graph layouts and theme settings if using Obsidian
+.obsidian/
+workspace.json
+# Prevents local editor settings if using VS Code
+.vscode/
+
+# --- OS Artifacts / Junk Files ---
+# macOS specific hidden files
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows specific thumbnail and folder cache files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Critical Security Exclusions ---
+# Prevents accidental upload of TryHackMe VPN connection profiles
+*.ovpn
+# Prevents raw notes, temporary passwords, or hashes from being pushed
+*temp*
+*draft*
